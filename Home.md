@@ -1,3 +1,3 @@
-Welcome to the DevelopDoc wiki!
+개발에 관련된 모든 문서들 입니다.
 
 [모든 페이지 보기](_pages)
