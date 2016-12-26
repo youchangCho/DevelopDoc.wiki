@@ -1,9 +1,7 @@
-# Unreal4 프로젝트 관리(svn, git) 방법
-
-## ignore 파일들 
+# ignore 파일들 
 기본적으로 Unreal 공식 홈페이지에 나와 있는 필수 파일 [(Unreal4 공식)](https://docs.unrealengine.com/latest/KOR/Engine/Basics/SourceControl/SVN/index.html "SVN 소스 컨트롤")은 다음과 같습니다.
 
-### 폴더
+## 폴더
 - Config
  - 프로젝트 설정에 관한 파일들입니다.
 - Content
@@ -11,16 +9,16 @@
 - Source
  - C++ 및 UI 에 필요한 cs 파일 등 프로그래머 개발 소스 입니다. 
 
-### 파일 
+## 파일 
 - projectname.uproject
 - Preview.png
 
 위 폴더와 파일은 반드시 필요하며 Binaries 폴더 는 옵션 이라고 나옵니다.
 
-### 옵션 폴더
+## 옵션 폴더
 - Binaries 
 
-## Binareis 폴더 
+# Binareis 폴더 
 
 Binareise 폴더에 가면 .pdb, .exe, .dll, .exp 파일이 위치해 있습니다. 
 여기서 필요한 부분은 .dll 파일 입니다. 
@@ -29,7 +27,7 @@ Unreal4 Edit를 이용하여 블루프린터 또는 컨텐츠 작업을 할 경�
 
 C++ 코드를 디버그 할 경우는 반드시 Visual studio 를 열어서 빌드를 해야 합니다.
 
-### Binareis 폴더 내부 .dll 파일 
+## Binareis 폴더 내부 .dll 파일 
 
 # GITHUB 
 git 을 사용할 경우 프로젝트 루트에 아래 파일을 첨부 
@@ -46,7 +44,7 @@ svn 은 git과 같은 설정 파일이 존재 하지 않기 때문에 직접 하
 
 ![Binaries 폴더 ignore 속성](https://trello-attachments.s3.amazonaws.com/5860b1cf71ec48df1f7d3cfe/745x290/88ff6c25927334200f0b2d1e8708b376/svn-property.png)
 
-## 결론
+# 결론
 Unity3D 나 Unreal 같은 3D Engine 은 프로젝트 자체가 엄청난 무개를 자랑합니다.
 특히 Unreal4 는 더 심합니다.
 
