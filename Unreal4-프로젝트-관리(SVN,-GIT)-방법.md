@@ -39,10 +39,12 @@ git 을 사용할 경우 프로젝트 루트에 아래 파일을 첨부
 svn 은 git과 같은 설정 파일이 존재 하지 않기 때문에 직접 하나 하나 해줘야 하는 번거로움이 있습니다. 
 
 위 폴더와 파일을 제외한 폴더와 파일을 각각 선택하여(파일은 같은 확장자 한번만) ignore 리스트에 추가 하여야 합니다.
-[TortoiseSVN ignore 리스트 설정](https://www.dropbox.com/s/taixjvm34dac3qu/%ED%8F%B4%EB%8D%94%20ignore%20%EC%84%A4%EC%A0%95.png?dl=0 "TortoiseSVN ignore 리스트 설정")
+
+![TortoiseSVN ignore 리스트 설정](https://trello-attachments.s3.amazonaws.com/5860b1cf71ec48df1f7d3cfe/1111x600/4e128336503bfc08989780121cae5e07/svn-ignore.png)
 
 설정을 추가 후 ignore 리스트를 보면 설정이 되어 있는 것을 확인 할 수 있습니다. 
-[Binaries 폴더 ignore 속성](https://www.dropbox.com/s/5i8u8fiwdvaa2sx/Binaries%20%ED%8F%B4%EB%8D%94%20ignore%20%EC%86%8D%EC%84%B1.png?dl=0 "Binaries 폴더 ignore 속성")
+
+![Binaries 폴더 ignore 속성](https://trello-attachments.s3.amazonaws.com/5860b1cf71ec48df1f7d3cfe/745x290/88ff6c25927334200f0b2d1e8708b376/svn-property.png)
 
 ## 결론
 Unity3D 나 Unreal 같은 3D Engine 은 프로젝트 자체가 엄청난 무개를 자랑합니다.
